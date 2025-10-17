@@ -3,117 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Hemanth Sai | AI Portfolio</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <div id="particles-js"></div>
+    
     <header>
         <div class="container">
-            <h1>My Portfolio</h1>
+            <div class="logo">
+                <h1>AI <span>Portfolio</span></h1>
+            </div>
             <nav>
                 <ul>
+                    <li><a href="#home" class="active">Home</a></li>
                     <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <section id="hero">
+    <section id="home" class="hero">
         <div class="container">
             <div class="hero-content">
-                <h2>Hello, I'm <span class="highlight">Your Name</span></h2>
-                <p>Web Developer & Designer</p>
-                <a href="#contact" class="btn">Contact Me</a>
+                <h1>Hello, I'm <span class="highlight">Hemanth Sai Gattamaneni</span></h1>
+                <div class="typing-text">
+                    <span id="typed"></span>
+                </div>
+                <p>B.Tech in AI & DS | Future Innovator in Artificial Intelligence</p>
+                <div class="hero-buttons">
+                    <a href="My_Resume.pdf" class="btn primary" target="_blank">View Resume</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="about">
+    <section id="about" class="about">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
+            <h2 class="section-title">About <span>Me</span></h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>I am a passionate web developer with experience in creating responsive and user-friendly websites. I enjoy solving complex problems and turning ideas into reality through code.</p>
-                    <p>With a strong foundation in HTML, CSS, and JavaScript, I build modern web applications that deliver exceptional user experiences.</p>
-                    <a href="#" class="btn">Download Resume</a>
+                    <p>I am a passionate AI & Data Science student at KLH University with a strong foundation in programming, machine learning, and web development. My goal is to innovate and create AI solutions that make a positive impact on society.</p>
+                    <p>I enjoy tackling complex problems and turning data into meaningful insights. With expertise in various programming languages and frameworks, I am constantly exploring new technologies and methodologies in the AI landscape.</p>
                 </div>
-                <div class="about-image">
-                    <img src="https://via.placeholder.com/300" alt="Profile Picture">
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <i class="fas fa-code"></i>
+                        <h3>4+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-certificate"></i>
+                        <h3>3+</h3>
+                        <p>Certifications</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>5+</h3>
+                        <p>Technologies</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="skills">
+    <section id="education" class="education">
         <div class="container">
-            <h2 class="section-title">Skills</h2>
-            <div class="skills-container">
-                <div class="skill-card">
-                    <i class="fab fa-html5"></i>
-                    <h3>HTML5</h3>
+            <h2 class="section-title">My <span>Education</span></h2>
+            <div class="education-card">
+                <div class="edu-icon">
+                    <i class="fas fa-graduation-cap"></i>
                 </div>
-                <div class="skill-card">
-                    <i class="fab fa-css3-alt"></i>
-                    <h3>CSS3</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-js"></i>
-                    <h3>JavaScript</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-react"></i>
-                    <h3>React</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-node-js"></i>
-                    <h3>Node.js</h3>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-git-alt"></i>
-                    <h3>Git</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <img src="https://via.placeholder.com/350x200" alt="Project 1">
-                    <div class="project-info">
-                        <h3>E-commerce Website</h3>
-                        <p>A fully responsive e-commerce platform built with React and Node.js.</p>
-                        <div class="project-links">
-                            <a href="#" class="btn btn-sm">View Demo</a>
-                            <a href="#" class="btn btn-sm">GitHub</a>
+                <div class="edu-details">
+                    <h3>B.Tech in Artificial Intelligence & Data Science</h3>
+                    <h4>KLH University, Aziz Nagar, Hyderabad</h4>
+                    <p>Expected Graduation: 2027</p>
+                    <div class="edu-stats">
+                        <div class="edu-stat">
+                            <span>Current CGPA</span>
+                            <h4>9.36</h4>
                         </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="https://via.placeholder.com/350x200" alt="Project 2">
-                    <div class="project-info">
-                        <h3>Task Management App</h3>
-                        <p>A task management application with user authentication and real-time updates.</p>
-                        <div class="project-links">
-                            <a href="#" class="btn btn-sm">View Demo</a>
-                            <a href="#" class="btn btn-sm">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="https://via.placeholder.com/350x200" alt="Project 3">
-                    <div class="project-info">
-                        <h3>Weather Dashboard</h3>
-                        <p>A weather application that displays current and forecasted weather data.</p>
-                        <div class="project-links">
-                            <a href="#" class="btn btn-sm">View Demo</a>
-                            <a href="#" class="btn btn-sm">GitHub</a>
+                        <div class="edu-stat">
+                            <span>2nd Year 2nd Semester SGPA</span>
+                            <h4>10.0</h4>
                         </div>
                     </div>
                 </div>
@@ -121,54 +101,513 @@
         </div>
     </section>
 
-    <section id="contact">
+    <section id="skills" class="skills">
         <div class="container">
-            <h2 class="section-title">Contact Me</h2>
-            <div class="contact-container">
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+            
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                <div class="skill-bars">
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Java</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>SQL</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
+                <div class="skill-bars">
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>HTML/CSS</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>React.js</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Django</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>MERN Stack</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3><i class="fas fa-database"></i> Databases</h3>
+                <div class="skill-bars">
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>MySQL</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>MongoDB</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>SQLite</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3><i class="fas fa-brain"></i> Machine Learning & AI</h3>
+                <div class="skill-bars">
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Scikit-learn</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>TensorFlow</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Keras</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>OpenCV</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3><i class="fas fa-mobile-alt"></i> Android Development</h3>
+                <div class="skill-bars">
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Android Studio</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Java (Android)</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>XML</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 65%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+                <div class="skill-bars">
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Google Colab</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>VS Code</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Git</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My <span>Projects</span></h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>MindScape – Mental Wellness Hub</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>A comprehensive mental health web application designed for students and mentors, featuring AI-based sentiment analysis for user interactions.</p>
+                        <div class="tech-stack">
+                            <span>MERN Stack</span>
+                            <span>AI</span>
+                            <span>Sentiment Analysis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Hemanth100306/MindScape" class="btn-small" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="https://mind-scape-kappa.vercel.app/" class="btn-small" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-eye"></i>
+                        <h3>Distracted Student Detection</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>An AI model that detects student distraction based on head angles, implemented using OpenCV and deep learning techniques.</p>
+                        <div class="tech-stack">
+                            <span>Computer Vision</span>
+                            <span>OpenCV</span>
+                            <span>Deep Learning</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Hemanth100306/CV_PROJECT" class="btn-small" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-calculator"></i>
+                        <h3>Linear Programming Solver</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>A web-based application developed in Django that solves Linear Programming problems using the Simplex and Graphical methods with an interactive UI.</p>
+                        <div class="tech-stack">
+                            <span>Django</span>
+                            <span>ML</span>
+                            <span>Interactive UI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/somu2323/Medresource-Allocator" class="btn-small" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="https://medresource-allocator-mm68.vercel.app/" class="btn-small" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications & <span>Achievements</span></h2>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="cert-details">
+                        <h3>MongoDB Developer & Learner Path Certification</h3>
+                        <p>Completed comprehensive training on MongoDB database design, operations, and best practices.</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="cert-details">
+                        <h3>Social Internship Certificate</h3>
+                        <p>Participated in community service and social impact projects, applying technical skills to address social challenges.</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="cert-details">
+                        <h3>Skill Week Participation</h3>
+                        <p>Participated in MongoDB skill development program guided by Chanda Raj Kumar, enhancing database management skills.</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="cert-details">
+                        <h3>Hackathon Participation</h3>
+                        <p>Developed a Blockchain-Based Ticketing System as part of a team hackathon challenge, implementing innovative solutions.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="extra-achievements">
+                <h3>Extracurricular Activities</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Member of SAC (Student Activity Center)</li>
+                    <li><i class="fas fa-check-circle"></i> Organized and participated in Teachers' Day Event (Music)</li>
+                    <li><i class="fas fa-check-circle"></i> Active participant in Skill Development Programs</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+            <div class="contact-content">
                 <div class="contact-info">
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i>
-                        <p>email@example.com</p>
+                        <div>
+                            <h3>Email</h3>
+                            <p>hemanthsaig200@gmail.com</p>
+                        </div>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-phone"></i>
-                        <p>+1 (123) 456-7890</p>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>9959196502</p>
+                        </div>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
-                        <p>City, Country</p>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Hyderabad, Telangana, India</p>
+                        </div>
                     </div>
                     <div class="social-links">
-                        <a href="#"><i class="fab fa-github"></i></a>
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/in/hemanth-sai-gattamanenii-7b7403260/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Hemanth100306" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="mailto:hemanthsaig200@gmail.com"><i class="fas fa-envelope"></i></a>
                     </div>
                 </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" placeholder="Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Your Message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn">Send Message</button>
-                </form>
             </div>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2023 My Portfolio. All Rights Reserved.</p>
+            <p>&copy; 2023 Hemanth Sai Gattamaneni | AI Portfolio</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        // Particles.js configuration
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", {
+                    particles: {
+                        number: { value: 80, density: { enable: true, value_area: 800 } },
+                        color: { value: "#3498db" },
+                        shape: { type: "circle" },
+                        opacity: { value: 0.5, random: false },
+                        size: { value: 3, random: true },
+                        line_linked: {
+                            enable: true,
+                            distance: 150,
+                            color: "#3498db",
+                            opacity: 0.4,
+                            width: 1
+                        },
+                        move: {
+                            enable: true,
+                            speed: 2,
+                            direction: "none",
+                            random: false,
+                            straight: false,
+                            out_mode: "out",
+                            bounce: false
+                        }
+                    },
+                    interactivity: {
+                        detect_on: "canvas",
+                        events: {
+                            onhover: { enable: true, mode: "grab" },
+                            onclick: { enable: true, mode: "push" },
+                            resize: true
+                        },
+                        modes: {
+                            grab: { distance: 140, line_linked: { opacity: 1 } },
+                            push: { particles_nb: 4 }
+                        }
+                    },
+                    retina_detect: true
+                });
+            }
+        });
+
+        // Typed.js initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof Typed !== 'undefined') {
+                var typed = new Typed('#typed', {
+                    strings: [
+                        "AI & Data Science Student",
+                        "Machine Learning Enthusiast",
+                        "Web Developer",
+                        "Future AI Innovator"
+                    ],
+                    typeSpeed: 50,
+                    backSpeed: 30,
+                    backDelay: 1500,
+                    startDelay: 500,
+                    loop: true
+                });
+            }
+        });
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Active navigation link
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav ul li a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Animate skill bars on scroll
+        const skillBars = document.querySelectorAll('.skill-progress .progress');
+        
+        function animateSkillBars() {
+            skillBars.forEach(bar => {
+                const position = bar.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.3;
+                
+                if (position < screenPosition) {
+                    bar.style.animation = 'progress 1s ease-in-out forwards';
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', animateSkillBars);
+        window.addEventListener('load', animateSkillBars);
+    </script>
 </body>
 </html>
